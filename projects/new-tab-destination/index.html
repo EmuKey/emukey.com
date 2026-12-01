@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d13">
+  <meta name="description" content="Set up New Tab Destination to open the website you choose whenever you open a new tab in Chrome.">
+  <title>New Tab Destination · EmuKey</title>
+  <link rel="canonical" href="https://emukey.com/projects/new-tab-destination/">
+  <link rel="icon" type="image/png" sizes="128x128" href="icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="wordmark" href="/" aria-label="EmuKey home">
+        <img src="/assets/emukey-mark.png" width="32" height="32" alt="">
+        <span>EmuKey</span>
+      </a>
+      <a class="header-link" href="#setup">Help</a>
+    </div>
+  </header>
+  <main class="container help">
+    <h1>New Tab <em>Destination</em></h1>
+    <p class="intro">Open the website you choose whenever you create a new tab in Chrome.</p>
+
+    <h2 id="setup">Set up your destination</h2>
+    <ol>
+      <li>If you have another Chrome extension that replaces the New Tab page, disable it.</li>
+      <li>To install an unpacked copy, extract the ZIP if needed. Open <code>chrome://extensions</code>, enable <strong>Developer mode</strong>, and select <strong>Load unpacked</strong>. Choose the folder containing <code>manifest.json</code>.</li>
+      <li>Open a new tab and select <strong>Open settings</strong>, or click the New Tab Destination toolbar icon.</li>
+      <li>Enter an address beginning with <code>https://</code> or <code>http://</code>, select <strong>Save</strong>, and open a new tab. If Chrome asks whether to keep the change, choose <strong>Keep it</strong>.</li>
+    </ol>
+    <p>The address is saved in your Chrome profile. Use <strong>Clear address</strong> to return to the setup page, or disable the extension to restore Chrome’s default New Tab page.</p>
+
+    <h2>Using it with BrowseDark</h2>
+    <p><a href="https://browsedark.com/">BrowseDark</a> can darken the website that opens in your new tab. Chrome restricts access to pages at <code>chrome-extension://</code> addresses, including another extension’s options page.</p>
+
+    <h2 id="privacy">New Tab Destination privacy policy</h2>
+    <p>The extension stores the address you choose in local extension storage in your Chrome profile and uses it to open your chosen page. The extension does not sync the address, send it to EmuKey, collect browsing history, or use analytics. When Chrome opens the destination, that website receives the usual request for the page and handles it under its own privacy practices.</p>
+    <p>The address stays in your Chrome profile until you replace it, select <strong>Clear address</strong>, or uninstall the extension.</p>
+    <p>New Tab Destination’s use of user data complies with the Chrome Web Store User Data Policy, including its Limited Use requirements. For privacy questions, email <a href="mailto:support@emukey.com">support@emukey.com</a>.</p>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <img src="icon.png" alt="" width="32" height="32">
+        <span>New Tab Destination</span>
+      </div>
+      <p>An <a href="/">EmuKey</a> product</p>
+    </div>
+  </footer>
+</body>
+</html>
