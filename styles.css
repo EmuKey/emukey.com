@@ -157,7 +157,7 @@ p { max-width: none; }
 .product {
   display: grid; grid-template-columns: 96px 1fr; gap: 28px; align-items: start;
 }
-.product .icon { width: 96px; height: 96px; display: block; border-radius: 20px; }
+.product .icon { width: 96px; height: 96px; display: block; }
 .product .icon-link { display: block; width: 96px; border-radius: 20px; transition: transform 80ms ease; }
 .product .icon-link:hover { transform: translateY(-2px); }
 @media (prefers-reduced-motion: reduce) { .product .icon-link { transition: none; } .product .icon-link:hover { transform: none; } }
