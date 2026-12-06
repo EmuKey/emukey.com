@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#080d13">
-  <meta name="description" content="Set up New Tab Destination to open the website you choose whenever you open a new tab in Chrome.">
+  <meta name="description" content="Set up New Tab Destination to open the website you choose, or a clean page with a clock and search, whenever you open a new tab in Chrome.">
   <title>New Tab Destination · EmuKey</title>
   <link rel="canonical" href="https://emukey.com/ntd/">
   <link rel="icon" type="image/png" sizes="128x128" href="icon.png">
@@ -22,28 +22,45 @@
   </header>
   <main class="container help">
     <h1>New Tab <em>Destination</em></h1>
-    <p class="intro">Open the website you choose whenever you create a new tab in Chrome.</p>
+    <p class="intro">Open the website you choose, or a clean page with a clock and search, whenever you create a new tab in Chrome.</p>
     <p><a href="https://chromewebstore.google.com/detail/new-tab-destination/pmddjbdgkgpbpiepjdnhgekfdehnpced" target="_blank" rel="noopener">Get it on the Chrome Web Store</a></p>
 
-    <h2 id="setup">Set up your destination</h2>
+    <h2 id="setup">Set up your new tab page</h2>
     <ol>
       <li>If you have another Chrome extension that replaces the New Tab page, disable it.</li>
       <li>Install New Tab Destination from the <a href="https://chromewebstore.google.com/detail/new-tab-destination/pmddjbdgkgpbpiepjdnhgekfdehnpced" target="_blank" rel="noopener">Chrome Web Store</a>. Or, to install an unpacked copy, extract the ZIP if needed. Open <code>chrome://extensions</code>, enable <strong>Developer mode</strong>, and select <strong>Load unpacked</strong>. Choose the folder containing <code>manifest.json</code>.</li>
-      <li>Open a new tab and select <strong>Open settings</strong>, or click the New Tab Destination toolbar icon.</li>
-      <li>Enter an address beginning with <code>https://</code> or <code>http://</code>, select <strong>Save</strong>, and open a new tab. If Chrome asks whether to keep the change, choose <strong>Keep it</strong>.</li>
+      <li>Open a new tab and select <strong>Open settings</strong>, or click the New Tab Destination toolbar icon and select <strong>Open settings</strong>.</li>
+      <li>Choose <strong>A website or page</strong> and enter an address, such as <code>https://example.com/</code>, a <code>file:///</code> address, or a Chrome page such as <code>chrome://bookmarks</code>. Or choose <strong>Clean page</strong>. Select <strong>Save</strong> and open a new tab. If Chrome asks whether to keep the change, choose <strong>Keep it</strong>.</li>
     </ol>
-    <p>To find a page you’ve visited, select <strong>Use Chrome history</strong> in settings and approve Chrome’s prompt. Type a site name or part of its address, choose a suggestion, and select <strong>Save</strong>.</p>
-    <p>When a new tab opens your website, the cursor stays in Chrome’s address bar, so you can still type a search or address right away. To put the cursor in the website instead, turn off <strong>Keep the cursor in the address bar</strong> in settings.</p>
-    <p>Your address and settings are saved in your Chrome profile and, if Chrome sync is on, follow you to your other computers. Use <strong>Clear address</strong> to return to the setup page, or disable the extension to restore Chrome’s default New Tab page.</p>
+    <p>To find a page you’ve visited, select <strong>Use Chrome history</strong> in settings and approve Chrome’s prompt. Type a site name or part of its address, choose a suggestion, and select <strong>Save</strong>. To open local files, turn on <strong>Allow access to file URLs</strong> for the extension in <code>chrome://extensions</code>; settings shows a button that takes you there.</p>
+
+    <h2 id="clean-page">The clean page</h2>
+    <p>The clean page shows a clock, a search box, and your saved pages as tiles, with nothing else. The search box uses the search engine chosen in your Chrome settings. In <strong>Advanced</strong>, under <strong>Clean page look</strong>, you can give it your own background color or picture and an accent color.</p>
+
+    <h2 id="switch">Switch from the toolbar</h2>
+    <p>Click the New Tab Destination toolbar icon to pick which of your pages opens in new tabs, in one click. Select <strong>Use this page for new tabs</strong> to save the page you’re looking at, or press <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>H</kbd>.</p>
+
+    <h2 id="advanced">Advanced settings</h2>
+    <p>Settings start simple. Everything else is in the <strong>Advanced</strong> section, which opens by itself when you use any of it:</p>
+    <ul>
+      <li><strong>Several pages:</strong> save up to 10 pages and take turns through them, open a random one, or open a different page by day and time, such as your work dashboard on weekdays from 9 to 5 and the news on weekends.</li>
+      <li><strong>Keep the cursor in the address bar:</strong> on by default, so you can type a search or address right away. Turn it off to put the cursor in the website instead.</li>
+      <li><strong>Offline page:</strong> when you’re offline, new tabs show a simple page with a <strong>Retry</strong> button instead of an error, and open your page as soon as you’re back online.</li>
+      <li><strong>Back up:</strong> export your pages and options to a file, and import them on another computer.</li>
+    </ul>
+    <p>Your pages and settings are saved in your Chrome profile and, if Chrome sync is on, follow you to your other computers. A clean page picture stays on the computer where you chose it. Use <strong>Clear address</strong> to return to the setup page, or disable the extension to restore Chrome’s default New Tab page.</p>
     <p>New Tab Destination follows Chrome’s language. It’s available in English, French, German, Italian, Japanese, Korean, Portuguese, Simplified and Traditional Chinese, and Spanish.</p>
 
     <h2>Using it with BrowseDark</h2>
     <p><a href="https://browsedark.com/">BrowseDark</a> can darken the website that opens in your new tab. Chrome restricts access to pages at <code>chrome-extension://</code> addresses, including another extension’s options page.</p>
 
     <h2 id="privacy">New Tab Destination privacy policy</h2>
-    <p>The extension stores the address you choose and its settings in Chrome’s extension storage in your Chrome profile and uses them to open your chosen page. If Chrome sync is on, Chrome syncs them to your other computers through your Google Account, as it does with your other Chrome settings. The extension never sends them to EmuKey and does not use analytics. When Chrome opens the destination, that website receives the usual request for the page and handles it under its own privacy practices.</p>
+    <p>The extension stores your pages and settings in Chrome’s extension storage in your Chrome profile and uses them to open the page you chose. If Chrome sync is on, Chrome syncs them to your other computers through your Google Account, as it does with your other Chrome settings. A picture you choose for the clean page stays in extension storage on that computer and isn’t synced. The extension never sends any of this to EmuKey and does not use analytics. When Chrome opens your destination, that website receives the usual request for the page and handles it under its own privacy practices.</p>
+    <p>If you select <strong>Use this page for new tabs</strong> or press its keyboard shortcut, the extension reads the address of the tab you’re looking at, only then and only that tab, and saves it as one of your pages.</p>
+    <p>If you use the clean page, its search box sends what you type to the search engine chosen in your Chrome settings, through Chrome, as a search from Chrome’s address bar would. The extension doesn’t keep or send your searches anywhere else.</p>
+    <p><strong>Export to a file</strong> saves your pages and options to a file on your computer, and <strong>Import from a file</strong> reads one you choose. Neither sends anything anywhere.</p>
     <p>If you select <strong>Use Chrome history</strong> and grant access, the extension searches your Chrome history as you type to suggest addresses in settings. It does not copy your browsing history into extension storage or send your history, search text, or suggestions to EmuKey or anyone else. Select <strong>Turn off history suggestions</strong> in settings to revoke access.</p>
-    <p>The address stays in your Chrome profile (and in Chrome sync, if it’s on) until you replace it, select <strong>Clear address</strong>, or uninstall the extension.</p>
+    <p>Your pages stay in your Chrome profile (and in Chrome sync, if it’s on) until you replace them, select <strong>Clear address</strong>, or uninstall the extension.</p>
     <p>New Tab Destination’s use of user data complies with the Chrome Web Store User Data Policy, including its Limited Use requirements. For privacy questions, email <a href="mailto:support@emukey.com">support@emukey.com</a>.</p>
   </main>
   <footer class="site-footer">
