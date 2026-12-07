@@ -154,6 +154,11 @@ h1 em {
 .help a.download:hover { filter: brightness(1.1); }
 .download-note { font-size: .9rem; opacity: .8; }
 
+.shots { display: flex; flex-wrap: wrap; gap: 1.25rem; margin: 1.5rem 0; }
+.shots figure { margin: 0; flex: 1 1 260px; max-width: 312px; }
+.shots img { display: block; width: 100%; height: auto; border-radius: 10px; box-shadow: 0 6px 20px rgba(0,0,0,.25); }
+.shots figcaption { font-size: .85rem; opacity: .75; margin-top: .4rem; text-align: center; }
+
 .status {
   display: inline-block;
   margin-top: 1.5rem;
