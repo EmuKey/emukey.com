@@ -83,29 +83,6 @@ nav.site a { color: var(--muted); text-decoration: none; margin-left: 24px; font
 nav.site a:hover { color: var(--ink); }
 nav.site { margin-left: auto; }
 
-/* Theme toggle, styled as a small keycap */
-.theme-toggle {
-  flex: none;
-  margin-left: 24px;
-  width: 40px; height: 40px;
-  display: grid; place-items: center;
-  padding: 0;
-  color: var(--ink);
-  background: var(--cap-top);
-  border: 1px solid var(--cap-edge);
-  border-radius: 10px;
-  box-shadow: 0 3px 0 var(--cap-edge);
-  cursor: pointer;
-  transition: transform 80ms ease, box-shadow 80ms ease;
-}
-.theme-toggle:hover { color: var(--teal); }
-.theme-toggle:active { transform: translateY(3px); box-shadow: 0 0 0 var(--cap-edge); }
-.theme-toggle:focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; }
-.theme-toggle svg { width: 20px; height: 20px; }
-.theme-toggle .sun { display: none; }
-:root[data-theme="dark"] .theme-toggle .sun { display: block; }
-:root[data-theme="dark"] .theme-toggle .moon { display: none; }
-@media (prefers-reduced-motion: reduce) { .theme-toggle { transition: none; } }
 
 /* Hero: the one memorable element, a row of keycaps */
 .hero { padding-top: clamp(16px, 2vw, 32px); padding-bottom: clamp(32px, 3vw, 48px); }
@@ -187,19 +164,12 @@ p { max-width: none; }
 footer.site { padding: 28px 0 40px; color: var(--muted); font-size: 0.9375rem; border-top: 1px solid var(--line); }
 
 @media (max-width: 600px) {
-  nav.site a { margin-left: 16px; }
-  .theme-toggle { margin-left: 16px; }
   .product { grid-template-columns: 1fr; }
   .history { grid-template-columns: 1fr; }
   .history dt { margin-top: 8px; }
 }
-@media (max-width: 440px) {
-  .brand-name { display: none; }
-  nav.site { white-space: nowrap; }
-}
 @media (max-width: 360px) {
-  nav.site a { margin-left: 12px; font-size: 0.9375rem; }
-  .theme-toggle { margin-left: 12px; }
+  nav.site a { margin-right: 14px; font-size: 0.9375rem; }
 }
 
 /* Inner pages: privacy, terms, 404 */
@@ -218,3 +188,24 @@ footer.site .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-conte
 footer.site nav a { color: var(--muted); margin-right: 20px; }
 footer.site nav a:last-child { margin-right: 0; }
 footer.site nav a:hover { color: var(--ink); }
+
+/* Color theme switch: System / Light / Dark, the same switch as browsedark.com (theme.js) */
+.theme-switch {
+  flex: none; display: flex; gap: 2px; padding: 3px; margin-left: 24px;
+  border: 1px solid var(--line); border-radius: 11px; background: var(--surface);
+}
+.theme-switch button {
+  display: grid; place-items: center; width: 34px; height: 32px; padding: 0;
+  border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer;
+}
+.theme-switch button:hover { color: var(--ink); }
+.theme-switch button[aria-pressed="true"] { background: var(--teal); color: var(--paper); }
+.theme-switch button:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+.theme-switch svg { width: 18px; height: 18px; }
+/* Phones: logo and theme switch on top, the menu on its own row below */
+@media (max-width: 600px) {
+  header.site { flex-wrap: wrap; }
+  .theme-switch { margin-left: auto; }
+  nav.site { order: 3; flex-basis: 100%; margin: 10px 0 0; white-space: nowrap; }
+  nav.site a { margin: 0 20px 0 0; }
+}

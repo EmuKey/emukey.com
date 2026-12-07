@@ -1,30 +1,44 @@
+// Color theme switch: System (the default), Light or Dark, the same switch as browsedark.com.
+// The choice is kept in this browser; System follows the computer's setting, even when it changes.
 (function () {
+  var key = 'theme';
   var root = document.documentElement;
-  var btn = document.querySelector('.theme-toggle');
   var media = window.matchMedia('(prefers-color-scheme: dark)');
+  var choice = 'system';
+  try {
+    var saved = localStorage.getItem(key);
+    if (saved === 'light' || saved === 'dark') choice = saved;
+  } catch (e) {}
 
-  function label() {
-    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-    var text = 'Switch to ' + next + ' mode';
-    btn.setAttribute('aria-label', text);
-    btn.setAttribute('title', text);
+  function apply() {
+    var theme = choice === 'system' ? (media.matches ? 'dark' : 'light') : choice;
+    root.setAttribute('data-theme', theme);
+    root.setAttribute('data-theme-choice', choice);
+    var buttons = document.querySelectorAll('[data-theme-set]');
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].setAttribute('aria-pressed', String(buttons[i].getAttribute('data-theme-set') === choice));
+    }
   }
 
-  btn.addEventListener('click', function () {
-    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-    root.setAttribute('data-theme', next);
-    try { localStorage.setItem('theme', next); } catch (e) {}
-    label();
-  });
+  function wire() {
+    var buttons = document.querySelectorAll('[data-theme-set]');
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].addEventListener('click', function () {
+        choice = this.getAttribute('data-theme-set');
+        try {
+          if (choice === 'system') localStorage.removeItem(key);
+          else localStorage.setItem(key, choice);
+        } catch (e) {}
+        apply();
+      });
+    }
+    apply();
+  }
 
-  // Follow the OS setting until the visitor picks one
-  media.addEventListener('change', function (e) {
-    var saved = null;
-    try { saved = localStorage.getItem('theme'); } catch (err) {}
-    if (saved) return;
-    root.setAttribute('data-theme', e.matches ? 'dark' : 'light');
-    label();
-  });
-
-  label();
+  apply();
+  var follow = function () { if (choice === 'system') apply(); };
+  if (media.addEventListener) media.addEventListener('change', follow);
+  else if (media.addListener) media.addListener(follow);
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', wire);
+  else wire();
 })();
