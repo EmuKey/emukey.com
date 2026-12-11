@@ -218,3 +218,5 @@ footer.site nav a:hover { color: var(--ink); }
 .skip-link:focus { left: 8px; }
 :root[data-theme="light"] a:focus-visible, :root[data-theme="light"] .theme-switch button:focus-visible { outline-color: var(--teal); }
 @media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) a:focus-visible, :root:not([data-theme="dark"]) .theme-switch button:focus-visible { outline-color: var(--teal); } }
+.store-badge { margin: 12px 0; line-height: 0; }
+.store-badge img { display: inline-block; height: auto; }
