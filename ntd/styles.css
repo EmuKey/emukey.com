@@ -176,3 +176,9 @@ h1 em {
 
 /* The EmuKey mark is white; draw it dark on the light theme. */
 :root:not([data-theme="dark"]) .wordmark img { filter: brightness(0); }
+
+/* Site review fixes 2026-12-11 */
+.store-cta { margin: 1.5rem 0 2rem; }
+.store-button { display: inline-block; padding: .75rem 1.3rem; border-radius: .7rem; font-weight: 700; text-decoration: none; background: var(--accent); color: var(--background); }
+.store-button:hover { filter: brightness(1.06); }
+.dev-note { font-size: .9rem; color: var(--muted); }

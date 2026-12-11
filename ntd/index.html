@@ -5,11 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f4f7f9" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#080d13" media="(prefers-color-scheme: dark)">
-  <meta name="description" content="Set up New Tab Destination to open the website you choose, or a clean page with a clock and search, whenever you open a new tab in Chrome.">
-  <title>New Tab Destination · EmuKey</title>
+  <meta name="description" content="Free Chrome extension that opens the website you choose, or a clean page with a clock and search, whenever you open a new tab.">
+  <meta property="og:title" content="New Tab Destination: Chrome extension to set your new tab page to any website">
+  <meta property="og:description" content="Free Chrome extension that opens the website you choose, or a clean page with a clock and search, whenever you open a new tab.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="EmuKey">
+  <meta property="og:url" content="https://emukey.com/ntd/">
+  <meta property="og:image" content="https://emukey.com/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "New Tab Destination", "url": "https://emukey.com/ntd/", "operatingSystem": "Chrome", "applicationCategory": "BrowserApplication", "downloadUrl": "https://chromewebstore.google.com/detail/new-tab-destination/pmddjbdgkgpbpiepjdnhgekfdehnpced", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "EmuKey LLC", "url": "https://emukey.com/"}}
+  </script>
+  <title>New Tab Destination: Chrome extension to set your new tab page to any website</title>
   <link rel="canonical" href="https://emukey.com/ntd/">
   <link rel="icon" type="image/png" sizes="128x128" href="icon.png">
-  <link rel="stylesheet" href="styles.css?v=20261207">
+  <link rel="stylesheet" href="styles.css?v=20261211">
   <script>
     // Set the theme before the page draws, so it never flashes the wrong one (theme.js runs the switch).
     (function () {
@@ -41,16 +53,18 @@
   <main class="container help">
     <h1>New Tab <em>Destination</em></h1>
     <p class="intro">Open the website you choose, or a clean page with a clock and search, whenever you create a new tab in Chrome.</p>
-    <p><a href="https://chromewebstore.google.com/detail/new-tab-destination/pmddjbdgkgpbpiepjdnhgekfdehnpced" target="_blank" rel="noopener">Get it on the Chrome Web Store</a></p>
+    <p class="store-cta"><a class="store-button" href="https://chromewebstore.google.com/detail/new-tab-destination/pmddjbdgkgpbpiepjdnhgekfdehnpced" target="_blank" rel="noopener">Add to Chrome, free</a></p>
 
     <h2 id="setup">Set up your new tab page</h2>
     <ol>
       <li>If you have another Chrome extension that replaces the New Tab page, disable it.</li>
-      <li>Install New Tab Destination from the <a href="https://chromewebstore.google.com/detail/new-tab-destination/pmddjbdgkgpbpiepjdnhgekfdehnpced" target="_blank" rel="noopener">Chrome Web Store</a>. Or, to install an unpacked copy, extract the ZIP if needed. Open <code>chrome://extensions</code>, enable <strong>Developer mode</strong>, and select <strong>Load unpacked</strong>. Choose the folder containing <code>manifest.json</code>.</li>
+      <li>Install New Tab Destination from the <a href="https://chromewebstore.google.com/detail/new-tab-destination/pmddjbdgkgpbpiepjdnhgekfdehnpced" target="_blank" rel="noopener">Chrome Web Store</a>.</li>
       <li>Open a new tab and select <strong>Open settings</strong>, or click the New Tab Destination toolbar icon and select <strong>Open settings</strong>.</li>
       <li>Choose <strong>A website or page</strong> and enter an address, such as <code>https://example.com/</code>, a <code>file:///</code> address, or a Chrome page such as <code>chrome://bookmarks</code>. Or choose <strong>Clean page</strong>. Select <strong>Save</strong> and open a new tab. If Chrome asks whether to keep the change, choose <strong>Keep it</strong>.</li>
     </ol>
     <p>To find a page you’ve visited, select <strong>Use Chrome history</strong> in settings and approve Chrome’s prompt. Type a site name or part of its address, choose a suggestion, and select <strong>Save</strong>. To open local files, turn on <strong>Allow access to file URLs</strong> for the extension in <code>chrome://extensions</code>; settings shows a button that takes you there.</p>
+
+    <p class="dev-note"><strong>For developers:</strong> to install an unpacked copy, extract the ZIP if needed, open <code>chrome://extensions</code>, enable <strong>Developer mode</strong>, select <strong>Load unpacked</strong> and choose the folder containing <code>manifest.json</code>.</p>
 
     <h2 id="clean-page">The clean page</h2>
     <p>The clean page shows a clock, a search box, and your saved pages as tiles, with nothing else. The search box uses the search engine chosen in your Chrome settings. In <strong>Advanced</strong>, under <strong>Clean page look</strong>, you can give it your own background color or picture and an accent color.</p>
@@ -87,7 +101,7 @@
         <img src="icon.png" alt="" width="32" height="32">
         <span>New Tab Destination</span>
       </div>
-      <p>An <a href="/">EmuKey</a> product</p>
+      <p>© 2026 <a href="https://emukey.com/">EmuKey LLC</a> · <a href="/support">Support</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></p>
     </div>
   </footer>
 </body>

@@ -168,9 +168,6 @@ footer.site { padding: 28px 0 40px; color: var(--muted); font-size: 0.9375rem; b
   .history { grid-template-columns: 1fr; }
   .history dt { margin-top: 8px; }
 }
-@media (max-width: 360px) {
-  nav.site a { margin-right: 14px; font-size: 0.9375rem; }
-}
 
 /* Inner pages: privacy, terms, 404 */
 .page { padding-top: clamp(20px, 3vw, 40px); padding-bottom: clamp(40px, 5vw, 72px); }
@@ -212,3 +209,12 @@ footer.site nav a:hover { color: var(--ink); }
   nav.site { order: 3; flex-basis: 100%; margin: 10px 0 0; white-space: nowrap; }
   nav.site a { margin: 0 20px 0 0; }
 }
+
+/* Site review fixes 2026-12-11 */
+@media (max-width: 360px) {
+  nav.site a { margin-right: 14px; font-size: 0.9375rem; }
+}
+.skip-link { position: absolute; left: -9999px; top: 8px; z-index: 10; padding: 8px 14px; border-radius: 8px; background: var(--ink); color: var(--paper); }
+.skip-link:focus { left: 8px; }
+:root[data-theme="light"] a:focus-visible, :root[data-theme="light"] .theme-switch button:focus-visible { outline-color: var(--teal); }
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) a:focus-visible, :root:not([data-theme="dark"]) .theme-switch button:focus-visible { outline-color: var(--teal); } }

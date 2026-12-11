@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>EmuKey LLC: Productivity software for Windows</title>
-<meta name="description" content="EmuKey LLC is an independent software company. Our products are DesktopEdit, a Windows text and hex editor for code, large logs, and binary files; DesktopWiki, a wiki for your family or small team that runs on your own PC; InCloseMail, a classic desktop email client for Microsoft 365; and PrivateSecretary, a private secretary that reads your mail and keeps track of your tasks, bills and appointments.">
+<meta name="description" content="EmuKey LLC makes focused Windows software: DesktopEdit text and hex editor, DesktopWiki self-hosted wiki, InCloseMail for Microsoft 365, and PrivateSecretary.">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta property="og:title" content="EmuKey LLC">
@@ -38,18 +38,21 @@
   "url": "https://emukey.com/",
   "logo": "https://emukey.com/assets/emukey-logo.png",
   "email": "support@emukey.com",
-  "address": { "@type": "PostalAddress", "addressCountry": "US" },
+  "address": { "@type": "PostalAddress", "addressRegion": "WI", "addressCountry": "US" },
+  "sameAs": ["https://desktopedit.com/", "https://desktopwiki.com/", "https://inclosemail.com/", "https://privatesecretary.app/"],
   "makesOffer": [
     { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "DesktopEdit", "url": "https://desktopedit.com/", "operatingSystem": "Windows", "applicationCategory": "DeveloperApplication" } },
     { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "DesktopWiki", "url": "https://desktopwiki.com/", "operatingSystem": "Windows", "applicationCategory": "BusinessApplication" } },
-    { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "InCloseMail", "url": "https://inclosemail.com/", "operatingSystem": "Windows", "applicationCategory": "CommunicationApplication" } }
+    { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "InCloseMail", "url": "https://inclosemail.com/", "operatingSystem": "Windows", "applicationCategory": "CommunicationApplication" } },
+    { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "PrivateSecretary", "url": "https://privatesecretary.app/", "operatingSystem": "Windows", "applicationCategory": "BusinessApplication" } }
   ]
 }
 </script>
-<link rel="stylesheet" href="/styles.css?v=20261207">
+<link rel="stylesheet" href="/styles.css?v=20261211">
 <script src="/theme.js?v=20261207" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#products">Skip to content</a>
 
 <header class="site wrap">
   <a class="brand" href="/" aria-label="EmuKey home"><span class="mark" aria-hidden="true"></span><span class="brand-name">EmuKey</span></a>
@@ -86,7 +89,7 @@
       <h2>Products</h2>
       <div class="product-list">
       <div class="product">
-        <a class="icon-link" href="https://desktopedit.com" target="_blank" rel="noopener"><img class="icon" src="/assets/desktopedit-icon.png?v=2" alt="DesktopEdit, visit desktopedit.com" width="96" height="96"></a>
+        <a class="icon-link" href="https://desktopedit.com" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img class="icon" src="/assets/desktopedit-icon.webp?v=4" alt="" width="96" height="96"></a>
         <div>
           <h3>DesktopEdit</h3>
           <span class="status">Available now</span>
@@ -95,7 +98,7 @@
         </div>
       </div>
       <div class="product">
-        <a class="icon-link" href="https://desktopwiki.com" target="_blank" rel="noopener"><img class="icon" src="/assets/desktopwiki-icon.png?v=2" alt="DesktopWiki, visit desktopwiki.com" width="96" height="96"></a>
+        <a class="icon-link" href="https://desktopwiki.com" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img class="icon" src="/assets/desktopwiki-icon.webp?v=4" alt="" width="96" height="96" loading="lazy" decoding="async"></a>
         <div>
           <h3>DesktopWiki</h3>
           <span class="status">Now in beta</span>
@@ -105,7 +108,7 @@
         </div>
       </div>
       <div class="product">
-        <a class="icon-link" href="https://inclosemail.com" target="_blank" rel="noopener"><img class="icon" src="/assets/inclosemail-icon.png?v=3" alt="InCloseMail, visit inclosemail.com" width="96" height="96"></a>
+        <a class="icon-link" href="https://inclosemail.com" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img class="icon" src="/assets/inclosemail-icon.webp?v=4" alt="" width="96" height="96" loading="lazy" decoding="async"></a>
         <div>
           <h3>InCloseMail</h3>
           <span class="status">Now in beta</span>
@@ -115,7 +118,7 @@
         </div>
       </div>
       <div class="product">
-        <a class="icon-link" href="https://privatesecretary.app" target="_blank" rel="noopener"><img class="icon" src="/assets/privatesecretary-icon.png" alt="PrivateSecretary, visit privatesecretary.app" width="96" height="96"></a>
+        <a class="icon-link" href="https://privatesecretary.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img class="icon" src="/assets/privatesecretary-icon.webp?v=4" alt="" width="96" height="96" loading="lazy" decoding="async"></a>
         <div>
           <h3>PrivateSecretary</h3>
           <span class="status">Now in beta</span>
@@ -132,7 +135,7 @@
       <h2>About</h2>
       <dl class="history">
         <dt>2026</dt>
-        <dd>EmuKey LLC was formed to publish desktop productivity software, starting with InCloseMail and followed by DesktopWiki.</dd>
+        <dd>EmuKey LLC was formed in Wisconsin to publish desktop productivity software, starting with InCloseMail, followed by DesktopWiki and DesktopEdit, and then PrivateSecretary, which links InCloseMail and DesktopWiki.</dd>
       </dl>
     </div>
   </section>
@@ -144,7 +147,7 @@
       <span class="logo mark" role="img" aria-label="EmuKey logo"></span>
       <div class="facts">
         <div><div class="k">Legal name</div><div class="v">EmuKey LLC</div></div>
-        <div><div class="k">Located in the</div><div class="v">United States</div></div>
+        <div><div class="k">Located in</div><div class="v">Wisconsin, United States</div></div>
         <div><div class="k">Contact</div><div class="v"><a href="mailto:support@emukey.com">support@emukey.com</a></div></div>
       </div>
       </div>
@@ -154,7 +157,7 @@
 
 <footer class="site">
   <div class="wrap">
-    <div>© 2026 EmuKey LLC. Microsoft 365 is a trademark of Microsoft Corporation. Windows is a trademark of the Microsoft group of companies.</div>
+    <div>© 2026 EmuKey LLC, a Wisconsin company. Microsoft 365 is a trademark of Microsoft Corporation. Windows is a trademark of the Microsoft group of companies.</div>
     <nav aria-label="Footer"><a href="/support">Support</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav>
   </div>
 </footer>
