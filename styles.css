@@ -142,6 +142,7 @@ p { max-width: none; }
 .status { display: inline-block; font-size: 0.9375rem; font-weight: 600; color: var(--teal); margin-bottom: 12px; }
 .product p { margin: 0 0 12px; }
 .product + .product { margin-top: 32px; padding-top: 32px; border-top: 1px solid var(--line); }
+.product p.together { padding-left: 12px; border-left: 3px solid var(--teal); }
 
 .history { display: grid; grid-template-columns: 7rem 1fr; gap: 12px 28px; }
 .history dt { font-weight: 800; font-size: 1.25rem; }
