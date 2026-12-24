@@ -185,7 +185,7 @@ dialog p{margin:0}
       <svg class="room" viewBox="0 0 500 700" preserveAspectRatio="xMidYMin slice" aria-hidden="true"></svg>
       <div id="note">
         <h1>Merry Christmas, Rob and Lisa!</h1>
-        <p>Here are some Digital Gifts!</p>
+        <p>Here are some Digital Gifts I made!</p>
         <p>They're all wrapped up around the tree. Shake them, open them, play with them. No returns.</p>
         <p class="script">Dennis &amp; Rachel Baker</p>
       </div>
@@ -213,7 +213,8 @@ dialog p{margin:0}
   <div id="say"><h2 id="sh">Santa Invaders</h2><p id="sp">Steer Santa with your mouse, finger or arrow keys. He throws the snowballs himself. Catch falling gifts for extras. 12 waves, and the first few are easy.</p><button class="btn go" id="play">Start</button></div>
 </dialog>
 <script>
-{
+/* A function, not a bare { } block: Safari 16 on older iPads loses the variables inside a bare block and the card never opens. */
+(()=>{
 /* ---------- The gifts. Edit words and links here. ---------- */
 const ANIME_URL='';   // paste the link here when the anime is ready; it is added to the "Do not open yet" gift on Christmas Day
 const XMAS=new Date(2026,11,25).getTime(),isXmas=()=>Date.now()>=XMAS;   // midnight wherever the reader is
@@ -554,7 +555,7 @@ for(const t of['keydown','keyup'])document.addEventListener(t,e=>{keys[e.code]=t
 $('game').addEventListener('close',()=>{run=0;if(gc)gc.suspend();music(wants);cancelAnimationFrame(raf)});
 addEventListener('resize',()=>{if($('game').open){size();if(!run)draw()}});
 document.addEventListener('visibilitychange',()=>{music(!document.hidden&&wants&&!$('game').open&&document.body.classList.contains('opened'))});
-}
+})();
 </script>
 </body>
 </html>
