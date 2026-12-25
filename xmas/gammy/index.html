@@ -354,7 +354,7 @@ let trainT=0,trainL=0;if(!calm)requestAnimationFrame(function go(t){requestAnima
  if(document.body.classList.contains('opened')&&!$('gift').open&&!$('game').open)runTrain(trainT+=dt)});
 
 /* ---------- Opening the card ---------- */
-let wants=true;   // music starts with the card; the button remembers a no
+let wants=true;try{wants=localStorage.getItem('xmas-gammy-music')!=='off'}catch{}   // music starts with the card; the browser remembers the button
 /* The switch sits beside the card when there is room, otherwise in a strip above it. */
 const place=()=>{const b=document.body;b.classList.remove('tight');b.classList.toggle('tight',(innerWidth-$('card').offsetWidth)/2<$('look').offsetWidth+28)};addEventListener('resize',place);
 function setOpen(o){if(o)deal();document.body.classList.toggle('opened',o);place();
@@ -467,7 +467,7 @@ function ding(f,t,v){for(const[m,g]of[[1,1],[3.01,.22]]){const o=ac.createOscill
 function sched(){while(at<ac.currentTime+.6){const[n,b]=TUNE[ni%TUNE.length];if(n!=='-')ding(HZ[n],at,.09);if(b>=1&&n!=='-')ding(HZ[n]/2,at,.035);at+=b*.32;ni++}}
 function music(on){clearInterval(timer);$('music').setAttribute('aria-pressed',on);$('music').textContent=on?'Music: On':'Music: Off';
  if(on){ac=ac||new AudioContext();ac.resume();at=ac.currentTime+.1;ni=0;sched();timer=setInterval(sched,200)}else if(ac)ac.suspend()}
-$('music').onclick=()=>music(wants=$('music').getAttribute('aria-pressed')!=='true');
+$('music').onclick=()=>{music(wants=$('music').getAttribute('aria-pressed')!=='true');try{localStorage.setItem('xmas-gammy-music',wants?'on':'off')}catch{}};
 
 /* ---------- Santa Invaders: Santa throws by himself, the player only steers ---------- */
 const cv=$('sky'),g=cv.getContext('2d'),VH=480,GROUND=VH-34,MAXLIVES=5,WAVES=12;
