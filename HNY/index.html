@@ -32,7 +32,7 @@ body {
 .scene { display: block; margin: 0 auto; width: min(100vw, calc((100vh - 9.5rem) * 16 / 9)); min-width: min(100vw, 30rem); height: auto; }
 h1 { padding: 1.1rem 1rem 0; font-size: clamp(1.7rem, 4.6vw, 2.9rem); line-height: 1.1; font-weight: 750; letter-spacing: -.01em; text-wrap: balance; }
 h1 b { color: #ffce5c; font-weight: inherit; }
-footer { padding: .9rem 1rem 1.1rem; font-size: .9rem; }
+footer { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem 1.5rem; padding: .9rem 1rem 1.1rem; font-size: .9rem; }
 footer a { color: #b9c6ee; text-underline-offset: .2em; }
 canvas { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; mix-blend-mode: screen; }
 </style>
@@ -44,7 +44,7 @@ canvas { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: n
     alt="Happy New Year from Dennis Baker and the crew of the Endurance. Nine crew members raise glasses and sparklers on the flight deck under a sky full of fireworks.">
   <h1>Happy New Year, everybody! Welcome to <b>2027</b>.</h1>
 </main>
-<footer><a href="/">emukey.com</a></footer>
+<footer><a href="/more">emukey.com</a><a href="https://bakerwoodstudios.com/">bakerwoodstudios.com</a></footer>
 <canvas id="sky" aria-hidden="true"></canvas>
 <script>
 // Fireworks over the sky. Click or tap anywhere to set one off. Off when the visitor prefers less motion.
